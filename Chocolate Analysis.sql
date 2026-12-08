@@ -1,6 +1,3 @@
-Select *
-from dbo.chocolate;
-
 Select company_location, AVG(rating) as AverageRating
 from dbo.chocolate
 Group by company_location;
